@@ -53,9 +53,20 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Get find all available data for some entities, Get constraint permutations for entities, Get create a map, Get values for variables, Get entities, Get find the relatives of an entity, Get datasets, Get questions, Get suggestions |
+<details>
+<summary><b>Default</b> (9 operations)</summary>
+
+- Get Find all available data for some entities
+- Get constraint permutations for entities
+- Get Create a map
+- Get values for variables
+- Get Entities
+- Get Find the relatives of an entity
+- Get datasets
+- Get questions
+- Get suggestions
+
+</details>
 
 ---
 

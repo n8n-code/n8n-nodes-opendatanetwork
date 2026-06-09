@@ -8,7 +8,7 @@ import type {
 export class OpendatanetworkApi implements ICredentialType {
 	name = 'N8nDevOpendatanetworkApi';
 
-	displayName = 'opendatanetwork API';
+	displayName = 'Opendatanetwork API';
 
 	icon: Icon = { light: 'file:../nodes/Opendatanetwork/opendatanetwork.svg', dark: 'file:../nodes/Opendatanetwork/opendatanetwork.dark.svg' };
 
@@ -22,7 +22,7 @@ export class OpendatanetworkApi implements ICredentialType {
 			default: 'http://api.opendatanetwork.com',
 			required: true,
 			placeholder: 'http://api.opendatanetwork.com',
-			description: 'The base URL of your opendatanetwork API server',
+			description: 'The base URL of your Opendatanetwork API server',
 		},
 		{
 			displayName: 'API Key',

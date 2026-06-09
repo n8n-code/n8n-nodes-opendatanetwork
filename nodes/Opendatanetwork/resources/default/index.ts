@@ -145,7 +145,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Entity Id",
+			"displayName": "Entity ID",
 			"name": "entity_id",
 			"required": true,
 			"description": "Comma separated list of entity IDs.",
@@ -257,7 +257,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Entity Id",
+			"displayName": "Entity ID",
 			"name": "entity_id",
 			"required": true,
 			"description": "Comma separated list of entity IDs.",
@@ -403,7 +403,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Entity Id",
+			"displayName": "Entity ID",
 			"name": "entity_id",
 			"required": true,
 			"description": "A comma separated list of entity IDs.\nEntities must have the same type and represent geographical regions.",
@@ -548,7 +548,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Entity Id",
+			"displayName": "Entity ID",
 			"name": "entity_id",
 			"description": "Comma separated list of entity IDs.\nDefaults to retrieving all entities.\nNote that since there is currently no results pagination,\nretrieving values for all entities may produce incomplete results.",
 			"default": "0100000US,0400000US53",
@@ -722,7 +722,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Entity Id",
+			"displayName": "Entity ID",
 			"name": "entity_id",
 			"description": "ID of the entity.",
 			"default": "0400000US53",
@@ -901,7 +901,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Entity Id",
+			"displayName": "Entity ID",
 			"name": "entity_id",
 			"required": true,
 			"description": "ID of the target entity.",
@@ -927,7 +927,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Variable Id",
+			"displayName": "Variable ID",
 			"name": "variable_id",
 			"description": "If this parameter is included, only entities with data for the given\nvariable will be returned. Note that this may cause the number of\nentities returned to be less than the specified `limit`.",
 			"default": "demographics.population.seattle",
@@ -1045,7 +1045,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Entity Id",
+			"displayName": "Entity ID",
 			"name": "entity_id",
 			"description": "Entities to use in formulating the query.",
 			"default": "0100000US",
@@ -1070,7 +1070,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Dataset Id",
+			"displayName": "Dataset ID",
 			"name": "dataset_id",
 			"description": "If included, the search terms of the dataset\nwill be used in the query.",
 			"default": "demographics.population",
@@ -1448,7 +1448,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Variable Id",
+			"displayName": "Variable ID",
 			"name": "variable_id",
 			"description": "This parameter is only available when suggesting entities with `type=entity`.\nIf it is provided, suggestions will be filtered to include\nonly entities that have data for the given variable.\n\nIf the variable provided is invalid, no entities will be returned.\n\nNote that this filtering will increase response time significantly,\nso it should only be used when necessary.",
 			"default": "demographics.population.count",

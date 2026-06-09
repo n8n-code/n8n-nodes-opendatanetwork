@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class Opendatanetwork implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'opendatanetwork',
+		displayName: 'Opendatanetwork',
 		name: 'N8nDevOpendatanetwork',
 		icon: { light: 'file:./opendatanetwork.svg', dark: 'file:./opendatanetwork.dark.svg' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'Socrata OpenDataNetwork (ODN) REST API exposes public data, often continuosly updated and enhanced, from many thousands of public',
-		defaults: { name: 'opendatanetwork' },
+		defaults: { name: 'Opendatanetwork' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
